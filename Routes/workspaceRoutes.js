@@ -1,5 +1,5 @@
 const express=require("express");
-const { createWorkSpace, AllWorkspace, singleWorkspace } = require("../controllers/workSpaceController");
+const { createWorkSpace, AllWorkspace, singleWorkspace, leaveWorkspace } = require("../controllers/workSpaceController");
 const authMiddleware = require("../middleware/authMiddleware");
 
 const WorkpaceRouter=express.Router();

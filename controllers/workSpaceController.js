@@ -6,7 +6,7 @@ const createWorkSpace = async (req, res) => {
         const { userId } = req.user
         const { name, description, owner } = req.body;
 
-        const workspace = await workSpace.create({ name, description, owner: userId });        
+        const workspace = await workSpace.create({ name, description, owner: userId, members:[userId] });        
 
         res.status(201).json({
             message: "workSpace created successfully",
