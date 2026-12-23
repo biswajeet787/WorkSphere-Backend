@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/biswajeet787/WorkSphere-Backend#readme",
   "dependencies": {
+    "@getbrevo/brevo": "^6.5.0",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",

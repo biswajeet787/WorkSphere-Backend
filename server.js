@@ -4,6 +4,7 @@ const cors=require("cors")
 const connectDb = require("./configure/Db");
 const router = require("./Routes/authRoutes");
 const WorkpaceRouter = require("./Routes/workspaceRoutes");
+const invitationRoutes = require("./Routes/invitationRoutes");
 const app=express();
 connectDb()
 app.use(express.json())
@@ -12,6 +13,7 @@ app.use(cors({
 }))
 app.use("/api",router)
 app.use("/api",WorkpaceRouter)
+app.use("/api/invitations", invitationRoutes);
 
 app.listen(3000,()=>{
     console.log("app running 3000");
